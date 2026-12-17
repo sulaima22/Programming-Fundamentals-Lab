@@ -16,6 +16,7 @@ Each lab folder holds the source code (`.cpp`) and a PDF with the code and its o
 | [Lab 07](Lab-07) | Nested loops with user input | Star triangle · Inverted number triangle · Number triangles with a user-chosen number of rows · Dry run |
 | [Lab 08](Lab-08) | Arrays | Salaries of 6 employees (with and without a loop) · Total and average of 10 marks |
 | [Lab 09](Lab-09) | Functions and `switch` | Calculator with a separate function for each operation and a division-by-zero check |
+| [Lab 10](Lab-10) | File handling (`ofstream`, `ifstream`, `ios::app`) | Save student information to a file · Read student information from a file · Store 5 employee records · Read and count employee records · Append new employees and show all records · Student results with a `struct` (show students with 50+ marks) · Theory questions on file handling |
 
 ## How to run
 
